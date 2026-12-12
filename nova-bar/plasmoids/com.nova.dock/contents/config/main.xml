@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <entry name="launchers" type="StringList">
+      <default></default>
+    </entry>
+    <entry name="magnification" type="Int">
+      <default>45</default>
+      <min>0</min>
+      <max>100</max>
+    </entry>
+    <entry name="iconScale" type="Int">
+      <default>66</default>
+      <min>40</min>
+      <max>90</max>
+    </entry>
+    <entry name="showPreviews" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="highlightWindows" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showBackground" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showSpotlight" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showDivider" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showMediaBadge" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="bounceOnLaunch" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="middleClickAction" type="Int">
+      <default>0</default>
+    </entry>
+    <entry name="showOnlyCurrentDesktop" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showOnlyCurrentActivity" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showOnlyCurrentScreen" type="Bool">
+      <default>false</default>
+    </entry>
+  </group>
+</kcfg>

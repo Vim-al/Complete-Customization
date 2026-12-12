@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>FluidWindowsConfig</class>
+ <widget class="QWidget" name="FluidWindowsConfig">
+  <layout class="QFormLayout" name="formLayout">
+   <item row="0" column="0">
+    <widget class="QLabel" name="label_OpenDuration">
+     <property name="text"><string>Open duration:</string></property>
+    </widget>
+   </item>
+   <item row="0" column="1">
+    <widget class="QSpinBox" name="kcfg_OpenDuration">
+     <property name="suffix"><string> ms</string></property>
+     <property name="minimum"><number>0</number></property>
+     <property name="maximum"><number>5000</number></property>
+     <property name="singleStep"><number>10</number></property>
+     <property name="specialValueText"><string>Default</string></property>
+    </widget>
+   </item>
+   <item row="1" column="0">
+    <widget class="QLabel" name="label_CloseDuration">
+     <property name="text"><string>Close duration:</string></property>
+    </widget>
+   </item>
+   <item row="1" column="1">
+    <widget class="QSpinBox" name="kcfg_CloseDuration">
+     <property name="suffix"><string> ms</string></property>
+     <property name="minimum"><number>0</number></property>
+     <property name="maximum"><number>5000</number></property>
+     <property name="singleStep"><number>10</number></property>
+     <property name="specialValueText"><string>Default</string></property>
+    </widget>
+   </item>
+   <item row="2" column="0">
+    <widget class="QLabel" name="label_OpenScale">
+     <property name="text"><string>Open from scale:</string></property>
+    </widget>
+   </item>
+   <item row="2" column="1">
+    <widget class="QDoubleSpinBox" name="kcfg_OpenScale">
+     <property name="minimum"><double>0.1</double></property>
+     <property name="maximum"><double>1.0</double></property>
+     <property name="singleStep"><double>0.01</double></property>
+     <property name="decimals"><number>2</number></property>
+    </widget>
+   </item>
+   <item row="3" column="0">
+    <widget class="QLabel" name="label_CloseScale">
+     <property name="text"><string>Close to scale:</string></property>
+    </widget>
+   </item>
+   <item row="3" column="1">
+    <widget class="QDoubleSpinBox" name="kcfg_CloseScale">
+     <property name="minimum"><double>0.1</double></property>
+     <property name="maximum"><double>1.0</double></property>
+     <property name="singleStep"><double>0.01</double></property>
+     <property name="decimals"><number>2</number></property>
+    </widget>
+   </item>
+   <item row="4" column="0" colspan="2">
+    <widget class="QCheckBox" name="kcfg_Springy">
+     <property name="text"><string>Spring overshoot when opening</string></property>
+    </widget>
+   </item>
+   <item row="5" column="0" colspan="2">
+    <widget class="QCheckBox" name="kcfg_LaunchFromCursor">
+     <property name="text"><string>Grow windows out of the cursor position</string></property>
+    </widget>
+   </item>
+   <item row="6" column="0">
+    <widget class="QLabel" name="label_OriginPull">
+     <property name="text"><string>Cursor pull strength:</string></property>
+    </widget>
+   </item>
+   <item row="6" column="1">
+    <widget class="QDoubleSpinBox" name="kcfg_OriginPull">
+     <property name="minimum"><double>0.0</double></property>
+     <property name="maximum"><double>1.0</double></property>
+     <property name="singleStep"><double>0.01</double></property>
+     <property name="decimals"><number>2</number></property>
+    </widget>
+   </item>
+   <item row="7" column="0">
+    <widget class="QLabel" name="label_MaxOriginOffset">
+     <property name="text"><string>Max launch offset:</string></property>
+    </widget>
+   </item>
+   <item row="7" column="1">
+    <widget class="QSpinBox" name="kcfg_MaxOriginOffset">
+     <property name="suffix"><string> px</string></property>
+     <property name="minimum"><number>0</number></property>
+     <property name="maximum"><number>1000</number></property>
+     <property name="singleStep"><number>2</number></property>
+    </widget>
+   </item>
+   <item row="8" column="0">
+    <widget class="QLabel" name="label_CloseSink">
+     <property name="text"><string>Close sink distance:</string></property>
+    </widget>
+   </item>
+   <item row="8" column="1">
+    <widget class="QSpinBox" name="kcfg_CloseSink">
+     <property name="suffix"><string> px</string></property>
+     <property name="minimum"><number>0</number></property>
+     <property name="maximum"><number>200</number></property>
+     <property name="singleStep"><number>2</number></property>
+    </widget>
+   </item>
+   <item row="9" column="0">
+    <widget class="QLabel" name="label_CloseSaturation">
+     <property name="text"><string>Close saturation (1 = off):</string></property>
+    </widget>
+   </item>
+   <item row="9" column="1">
+    <widget class="QDoubleSpinBox" name="kcfg_CloseSaturation">
+     <property name="minimum"><double>0.0</double></property>
+     <property name="maximum"><double>1.0</double></property>
+     <property name="singleStep"><double>0.05</double></property>
+     <property name="decimals"><number>2</number></property>
+    </widget>
+   </item>
+   <item row="10" column="0" colspan="2">
+    <widget class="QCheckBox" name="kcfg_IconLaunchZoom">
+     <property name="text"><string>Zoom apps out of the dock/menu icon they were launched from</string></property>
+    </widget>
+   </item>
+   <item row="11" column="0">
+    <widget class="QLabel" name="label_IconLaunchDuration">
+     <property name="text"><string>Icon zoom duration:</string></property>
+    </widget>
+   </item>
+   <item row="11" column="1">
+    <widget class="QSpinBox" name="kcfg_IconLaunchDuration">
+     <property name="suffix"><string> ms</string></property>
+     <property name="minimum"><number>0</number></property>
+     <property name="maximum"><number>5000</number></property>
+     <property name="singleStep"><number>10</number></property>
+     <property name="specialValueText"><string>Default</string></property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

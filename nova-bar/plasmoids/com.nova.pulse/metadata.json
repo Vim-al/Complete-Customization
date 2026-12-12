@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Authors": [{ "Name": "Nova" }],
+        "Category": "System Information",
+        "Description": "Live CPU, memory, temperature and network sparklines with a full system dashboard",
+        "Icon": "utilities-system-monitor",
+        "Id": "com.nova.pulse",
+        "License": "GPL-2.0+",
+        "Name": "Nova Pulse",
+        "Version": "1.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

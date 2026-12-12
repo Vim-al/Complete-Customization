@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+                          http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+    <kcfgfile name=""/>
+    <group name="">
+        <entry name="OpenDuration" type="UInt">
+            <default>380</default>
+        </entry>
+        <entry name="CloseDuration" type="UInt">
+            <default>230</default>
+        </entry>
+        <entry name="OpenScale" type="Double">
+            <default>0.86</default>
+        </entry>
+        <entry name="CloseScale" type="Double">
+            <default>0.88</default>
+        </entry>
+        <entry name="Springy" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="LaunchFromCursor" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="OriginPull" type="Double">
+            <default>0.14</default>
+        </entry>
+        <entry name="MaxOriginOffset" type="UInt">
+            <default>140</default>
+        </entry>
+        <entry name="CloseSink" type="UInt">
+            <default>14</default>
+        </entry>
+        <entry name="CloseSaturation" type="Double">
+            <default>0.5</default>
+        </entry>
+        <entry name="IconLaunchZoom" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="IconLaunchDuration" type="UInt">
+            <default>460</default>
+        </entry>
+    </group>
+</kcfg>

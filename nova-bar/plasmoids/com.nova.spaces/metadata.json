@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Authors": [{ "Name": "Nova" }],
+        "Category": "Windows and Tasks",
+        "Description": "Overview button and fluid virtual-desktop indicator",
+        "Icon": "virtual-desktops",
+        "Id": "com.nova.spaces",
+        "License": "GPL-2.0+",
+        "Name": "Nova Spaces",
+        "Version": "1.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

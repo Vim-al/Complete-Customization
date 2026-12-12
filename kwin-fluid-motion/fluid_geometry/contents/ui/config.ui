@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>FluidGeometryConfig</class>
+ <widget class="QWidget" name="FluidGeometryConfig">
+  <layout class="QFormLayout" name="formLayout">
+   <item row="0" column="0">
+    <widget class="QLabel" name="label_MaximizeDuration">
+     <property name="text"><string>Maximize duration:</string></property>
+    </widget>
+   </item>
+   <item row="0" column="1">
+    <widget class="QSpinBox" name="kcfg_MaximizeDuration">
+     <property name="suffix"><string> ms</string></property>
+     <property name="minimum"><number>0</number></property>
+     <property name="maximum"><number>5000</number></property>
+     <property name="singleStep"><number>10</number></property>
+     <property name="specialValueText"><string>Default</string></property>
+    </widget>
+   </item>
+   <item row="1" column="0" colspan="2">
+    <widget class="QCheckBox" name="kcfg_AnimateTiling">
+     <property name="text"><string>Animate tiling, snapping and moves between screens</string></property>
+    </widget>
+   </item>
+   <item row="2" column="0">
+    <widget class="QLabel" name="label_TileDuration">
+     <property name="text"><string>Tiling duration:</string></property>
+    </widget>
+   </item>
+   <item row="2" column="1">
+    <widget class="QSpinBox" name="kcfg_TileDuration">
+     <property name="suffix"><string> ms</string></property>
+     <property name="minimum"><number>0</number></property>
+     <property name="maximum"><number>5000</number></property>
+     <property name="singleStep"><number>10</number></property>
+     <property name="specialValueText"><string>Default</string></property>
+    </widget>
+   </item>
+   <item row="3" column="0">
+    <widget class="QLabel" name="label_ExcludedWindowClasses">
+     <property name="text"><string>Excluded window classes (comma separated):</string></property>
+    </widget>
+   </item>
+   <item row="3" column="1">
+    <widget class="QLineEdit" name="kcfg_ExcludedWindowClasses">
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

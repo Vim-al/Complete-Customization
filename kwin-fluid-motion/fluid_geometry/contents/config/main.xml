@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+                          http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+    <kcfgfile name=""/>
+    <group name="">
+        <entry name="MaximizeDuration" type="UInt">
+            <default>300</default>
+        </entry>
+        <entry name="AnimateTiling" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="TileDuration" type="UInt">
+            <default>320</default>
+        </entry>
+        <entry name="ExcludedWindowClasses" type="String">
+            <default>krunner,yakuake,plasmashell,spectacle,xwaylandvideobridge</default>
+        </entry>
+    </group>
+</kcfg>

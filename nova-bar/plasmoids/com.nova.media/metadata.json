@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Authors": [{ "Name": "Nova" }],
+        "Category": "Multimedia",
+        "Description": "Now-playing pill with album-art colours, live progress and a rich player popup",
+        "Icon": "media-playback-start",
+        "Id": "com.nova.media",
+        "License": "GPL-2.0+",
+        "Name": "Nova Media",
+        "Version": "1.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

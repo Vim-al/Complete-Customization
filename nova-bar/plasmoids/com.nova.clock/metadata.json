@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Authors": [{ "Name": "Nova" }],
+        "Category": "Date and Time",
+        "Description": "Rolling-digit clock with a calendar, greeting and time-progress popup",
+        "Icon": "preferences-system-time",
+        "Id": "com.nova.clock",
+        "License": "GPL-2.0+",
+        "Name": "Nova Clock",
+        "Version": "1.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,22 @@
+{
+    "KPackageStructure": "KWin/Effect",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Fluid Motion (based on KWin Maximize by Martin Gräßlin)"
+            }
+        ],
+        "Category": "Appearance",
+        "Description": "Silky maximize/restore plus animated tiling, snapping and moving windows between screens",
+        "EnabledByDefault": false,
+        "Icon": "preferences-system-windows-effect-maximize",
+        "Id": "fluid_geometry",
+        "License": "GPL",
+        "Name": "Fluid Geometry",
+        "Version": "1.0"
+    },
+    "X-KDE-ConfigModule": "kcm_kwin4_genericscripted",
+    "X-KDE-Ordering": 60,
+    "X-KWin-Exclusive-Category": "maximize",
+    "X-Plasma-API": "javascript"
+}
